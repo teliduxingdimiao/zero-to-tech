@@ -24,7 +24,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="zh-CN">
-      <head>
+      <body>
         {/* Google Tag Manager */}
         <Script
           src="https://www.googletagmanager.com/gtm.js?id=GTM-W7LQXDWL"
@@ -39,9 +39,7 @@ export default function RootLayout({ children }) {
             gtag('js', new Date());
           `}
         </Script>
-      </head>
 
-      <body>
         <div className="app-shell">
           <div className="page-shell">
             <main className="page-content">{children}</main>
