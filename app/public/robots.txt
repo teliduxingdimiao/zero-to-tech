@@ -1,0 +1,37 @@
+
+# ==========================================
+# Website: cloudaincrad.cn
+# Policy: Restrict API access and AI training crawlers
+# ==========================================
+
+# 1. All crawlers: Disallow API endpoints
+User-agent: *
+Disallow: /api/
+
+# 2. OpenAI crawlers
+# GPTBot: OpenAI model training crawler
+# OAI-SearchBot: OpenAI search crawler
+# ChatGPT-User: User-initiated browsing crawler
+User-agent: GPTBot
+Disallow: /
+
+User-agent: OAI-SearchBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+# 3. Anthropic crawlers
+# ClaudeBot: Anthropic crawler
+# Claude-Web: Anthropic web crawler
+# Claude-User: User-initiated browsing
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+# End of robots.txt
